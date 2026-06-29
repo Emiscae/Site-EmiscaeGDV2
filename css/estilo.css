@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 2px;
+
+    font-family: 'Px437 ATI 8x16';
+}
+@font-face {
+      font-family: 'Px437 ATI 8x16';
+      src: url('../fonts/Px437_ATI_8x16.woff2') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+}
+body{
+    /*background-color: #c0a0df;*/
+    background-image: url(../img/background.jpg);
+    background-size: 2250px;      /* faz a imagem preencher a tela */
+    background-repeat: repeat; /* evita repetição */
+    background-position: center;  /* centraliza a imagem */
+    display: flex;
+    /*justify-content: center;*/
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    font-family: 'Px437 ATI 8x16';
+    position: relative;
+}
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    /* 1. Aplica o desfoque (Aumente ou diminua os pixels para mais/menos blur) */
+    backdrop-filter: blur(4px); 
+    -webkit-backdrop-filter: blur(4px); /* Garante compatibilidade no Safari */
+    
+    /* 2. Cria o efeito fosco esbranquiçado ou escurecido (opcional) */
+    background-color: rgba(255, 255, 255, 0.05); /* Um toque leve de branco translúcido */
+    
+    /* 3. Garante que fique atrás de todo o conteúdo do site */
+    z-index: -1; 
+}
+.header{
+    /*width: 800px;*/
+    margin-right: 1px;
+    margin-left: 1px;
+    height: 61px;
+    background-color: #744f94;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+.footer{
+    width: 825px;
+    height: 61px;
+    background-color: #744f94;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    margin-top: auto; /* empurra pro fim */
+    margin-bottom: 7px;
+}
+nav{
+    width: 100%;
+    display: flex;
+    
+    justify-content: space-between;
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 30px;
+    padding: 7px;
+    color: #ffffff;
+    white-space: nowrap;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    white-space: nowrap;
+}
+nav a{
+    text-decoration: none;
+    color: #ffffff;
+    gap: 0px;
+}
+a{
+        text-decoration: none;
+        color: inherit;
+}

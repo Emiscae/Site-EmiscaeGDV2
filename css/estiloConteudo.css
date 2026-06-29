@@ -1,0 +1,363 @@
+.conteudo{
+    padding: 22px;
+    margin-top: 10px;
+    height: 680px;
+    width: 790px;
+    background-color: #744f94;
+    border-radius: 15px;
+    /*display: flex;
+    align-items: left;
+    flex-direction: column;*/
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+.perfil{
+    padding: 22px;
+    margin-top: 10px;
+    min-height: 250px;
+    width: 790px;
+    background-color: #744f94;
+    border-radius: 15px;
+    /*display: flex;
+    align-items: left;
+    flex-direction: column;*/
+    display: flex;
+    gap: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+.painel{
+    padding: 22px;
+    margin-top: 10px;
+    width: 790px;
+    background-color: #744f94;
+    border-radius: 15px;
+    gap: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    height: auto !important;
+}
+.linha{
+    background-color: #c0a0df;
+    border-radius: 10px;
+    padding-bottom: 10px;
+}
+/* 1. Remove o Grid de duas colunas e limpa a altura fixa desta tela específica */
+.container-postagem {
+    display: flex !important;
+    flex-direction: column;
+    height: auto !important; /* Deixa o container crescer conforme o tamanho do form */
+    max-width: 550px;        /* Deixa o card centralizado e mais elegante */
+    margin: 40px auto;       /* Centraliza na tela */
+}
+
+/* Alinha o título */
+.container-postagem h2 {
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* 2. Organiza o formulário em uma coluna única de cima para baixo */
+.form-postagem {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+/* 3. Agrupa a Label acima do seu respectivo Input */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+    color: #ffffff;
+    margin-left: 28px;
+}
+
+/* 4. Sobrescreve os 115px globais para que os campos ocupem o espaço correto */
+.form-postagem input[type="text"],
+.form-postagem input[type="file"],
+.form-postagem textarea {
+    width: 100% !important; /* Força a barra a usar a largura total do card */
+    max-width: 480px;
+    box-sizing: border-box;
+}
+
+/* Ajuste fino para a caixa de texto grande */
+.form-postagem textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+/* Garante que o botão de enviar fique bem posicionado */
+.form-postagem input[type="submit"] {
+    margin-top: 10px;
+    align-self: center; /* Alinha o botão à esquerda */
+    
+}
+.titulo{
+    margin-top: 5px;
+    height: 70px;
+    width: 480px;
+    color: #ffffff;
+    font-size: 32px;
+    background-color: #5c3b79;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    text-align: center;
+}
+.usuario-post{
+    display: flex;
+    align-items: center; /* alinha verticalmente */
+    gap: 10px; /* espaço entre foto e nome */
+}
+.backImage{
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    background-color: #5c3b79;
+    margin-top: 15px;
+    height: 480px;
+    width: 480px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.loja{
+    background-color: #744f94;
+    padding: 22px;
+    border-radius: 15px;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 790px;
+}
+.card{
+    color: #ffffff;
+    width: 150px;
+    background-color: #5c3b79;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 0.9rem;
+    transition: transform 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+.card:hover{
+    transition: 0.4s ease;
+    transform: scale(1.05);
+}
+.produto{
+    color: #ffffff;
+    background-color: #744f94;
+    padding: 22px;
+    border-radius: 15px;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    display: flex;
+    width: 790px;
+    flex-direction: row;
+}
+.produto2{
+    margin-left: 15px;
+    width: 550px;
+    background-color: #5c3b79;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    
+}
+input[type=text],
+input[type=email],
+input[type=password],
+input[type=file],
+input[type=date]{
+    width: 115px;
+    padding: 12px;
+    margin: 8px 0;
+    display: inline-block; /*Mantém o comportamento em linha*/
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box; /*inclui padding e borda no calculo da largura*/
+    font-size: 1rem;
+    background-color: #ffffff;
+}
+input[type=submit]{
+    width: 250px;
+    background-color: #c0a0df;
+    color: #000000;
+    padding: 14px;
+    margin: 12px 0;
+    font-size: 20px;
+    border-radius: 8px;
+    border-color: #c0a0df;
+    cursor: pointer;
+    font-weight: 550;
+    transition: background .2s, transform .05s;
+    
+}
+input[type=button]{
+    background-color: #744f94;
+    color: #ffffff;
+    width: 120px;
+    height: 35px;
+    border-radius: 10px;
+}
+.comentarios{
+    border-radius: 15px;
+    /*margin-top: 5px;*/
+    width: 280px;
+    height: 470px;
+    background-color:#5c3b79;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+.user{
+    display: grid;
+    grid-template-columns: repeat(2, 74px);
+    gap: 0px;
+}
+.login{
+    width: 250px;
+    /*height: 450px;*/
+    height: auto !important;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+    background-color: #744f94;
+    border-radius: 15px;
+    margin-top: 15px;
+    text-align: center;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+.cadastro{
+    width: 250px;
+    /*height: 630px;*/
+    height: auto !important;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+    background-color: #744f94;
+    border-radius: 15px;
+    margin-top: 15px;
+    text-align: center;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+textarea{
+    width: 115px;
+    padding: 12px;
+    margin: 8px 0;
+    display: inline-block; /*Mantém o comportamento em linha*/
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box; /*inclui padding e borda no calculo da largura*/
+    font-size: 1rem;
+    background-color: #ffffff;
+}
+.endereco{
+    height: auto !important;
+    min-height: 500px;
+    padding: 40px;
+    box-sizing: border-box;
+    margin-bottom: 50px;
+    margin-top: 30px;
+}
+.campo-full {
+    grid-column: span 2;
+}
+.form-endereco label {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 5px;
+    display: inline-block;
+}
+.form-endereco input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #333333;
+    box-sizing: border-box;
+    transition: box-shadow 0.2s ease;
+}
+.form-endereco input:focus {
+    outline: none;
+    box-shadow: 0 0 8px #b391d7;
+}
+.container-compra {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr; /* Lado esquerdo maior que o direito */
+    gap: 30px;
+    width: 100%;
+    max-width: 1000px; /* Alargado para caber as duas seções perfeitamente */
+    margin: 30px auto 50px auto;
+}
+.bloco-checkout {
+    background-color: #5c3b79; /* Cor base do seu tema */
+    border-radius: 12px;
+    padding: 30px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+    height: auto !important;
+}
+.form-endereco {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    text-align: left;
+}
+.bloco-checkout input {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #333333;
+    box-sizing: border-box;
+}
+.resumo-pedido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+.btn-finalizar {
+    background-color: #a370cc;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px;
+    transition: background 0.2s;
+}
+.btn-finalizar:hover {
+    background-color: #bd8be6;
+}
+
+/* Responsividade simples para telas menores */
+@media (max-width: 768px) {
+    .container-compra {
+        grid-template-columns: 1fr;
+    }
+}
